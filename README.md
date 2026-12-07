@@ -1,73 +1,28 @@
 # Road to AI Engineer
 
-An active development workspace for course exercises, experiments, and portfolio-oriented AI/software engineering work. The repository is organized around independent units of work; it is not a single application and does not use one shared dependency environment.
+My coursework and practice archive for Python, algorithms, data and AI engineering. Each exercise or course has its own setup.
 
-## Start Work
+## Start with PromptVault
 
-1. Open `Road to AI Engineer.code-workspace` in VS Code.
-2. Read `CURRENT_WORK.md` for the exact current task, path, output, and completion rule.
-3. Use `ROADMAP.md` to map the Notion Life OS calendar to the correct codebase.
-4. Run tests from the relevant course exercise or project root, not from the repository root.
+[PromptVault](stage-02-python-software-design/CS50P/Final%20Project/promptvault_cs50p_final_project/) is my completed CS50P final project. It’s a Python command-line tool for storing, searching, comparing and exporting prompts locally. The app uses the Python standard library. The test suite uses pytest.
 
-## Architecture
+- [Quick start and commands](stage-02-python-software-design/CS50P/Final%20Project/promptvault_cs50p_final_project/README.md)
+- [CLI implementation](stage-02-python-software-design/CS50P/Final%20Project/promptvault_cs50p_final_project/project.py)
+- [Tests](stage-02-python-software-design/CS50P/Final%20Project/promptvault_cs50p_final_project/test_project.py)
 
-The repository uses a hybrid stage structure. Course-required layouts stay intact inside each stage. Independent portfolio applications remain separate Git repositories and are exposed through the multi-root VS Code workspace.
+## Browse coursework
 
-| Stage | Development focus | Current state |
-|---|---|---|
-| `stage-01-cs-foundations/` | Git/GitHub and CS foundations | Historical reference |
-| `stage-02-python-software-design/` | CS50P, Python exercises, software-design notes | CS50P completed; design videos ongoing |
-| `stage-03-data-structures-algorithms/` | Historical DSA course work and independent LeetCode | Structured curriculum retired; practice self-directed |
-| `stage-04-data-scientific-python/` | NumPy, pandas, Matplotlib, SciPy | Planned |
-| `stage-05-machine-learning/` | CS50 AI, ML foundations, model projects | Active: CS50 AI |
-| `stage-06-backend-infrastructure/` | APIs, Docker, databases, deployment | Planned |
-| `stage-07-ai-engineering/` | Hugging Face, LLMs, RAG, agents | Planned |
-| `stage-08-security-specialization/` | AI security and portfolio hardening | Deferred |
+| Area | Folder |
+| --- | --- |
+| Computer science foundations | [Stage 01](stage-01-cs-foundations/) |
+| Python and software design | [Stage 02](stage-02-python-software-design/) |
+| Data structures and algorithms | [Stage 03](stage-03-data-structures-algorithms/) |
+| Scientific Python | [Stage 04](stage-04-data-scientific-python/) |
+| Machine learning | [Stage 05](stage-05-machine-learning/) |
+| Backend infrastructure | [Stage 06](stage-06-backend-infrastructure/) |
+| AI engineering | [Stage 07](stage-07-ai-engineering/) |
+| Security notes | [Stage 08](stage-08-security-specialization/) |
 
-## Active Work Units
+The [roadmap](ROADMAP.md) and [July 2026 work note](docs/archive/2026-07-23-current-work.md) record earlier plans. Treat course exercises and plans as dated snapshots. For more finished projects, see [my GitHub profile](https://github.com/veselinkalinov).
 
-| Unit | Location | Type | Status | Primary verification |
-|---|---|---|---|---|
-| CS50 AI | `stage-05-machine-learning/CS50AI/` | Course and projects | Active | Course-specific checks per project |
-| AI Prompt Optimizer | `../aiprompts-optimizer/` | Independent portfolio project | Active external repository | `backend/venv/Scripts/python.exe -m pytest -q` |
-| WC2026 Predictor | `../wc2026-predictor/` | Independent ML project and technical curriculum | Active external repository with local uncommitted data | Project-specific tests; preserve current working tree |
-| PromptVault | `stage-02-python-software-design/CS50P/Final Project/promptvault_cs50p_final_project/` | Completed CS50P final project | Completed | `python -m pytest -q` |
-
-## Environment Rules
-
-- Keep dependencies local to each project or course work unit.
-- Preserve official grader filenames and distribution structures.
-- Do not treat stage directories as shared Python import roots.
-- Use relative repository paths in committed configuration.
-- Keep secrets in ignored environment files; commit only templates such as `.env.example`.
-- Generated caches and native build artifacts are ignored. Six historical `.exe` files remain tracked pending explicit approval to remove them.
-
-## Development Commands
-
-PromptVault:
-
-```powershell
-cd "stage-02-python-software-design\CS50P\Final Project\promptvault_cs50p_final_project"
-python -m pytest -q
-```
-
-C syntax check without generating a binary:
-
-```powershell
-gcc -fsyntax-only "path\to\exercise.c"
-```
-
-Run the historical linear-search exercise:
-
-```powershell
-.\run-search.ps1
-```
-
-## Planning Source
-
-The Notion Life OS calendar is the daily scheduling source of truth. `ROADMAP.md` contains only the stable mapping from scheduled work to code paths. `CURRENT_WORK.md` is the short operational handoff for the current day.
-
-## Repository
-
-- Remote: https://github.com/veselinkalinov/AIEngineeringRoadmap
-- License: MIT
+[MIT License](LICENSE)
